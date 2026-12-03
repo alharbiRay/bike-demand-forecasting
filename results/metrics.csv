@@ -1,0 +1,19 @@
+split,model,set,rmse,mae,r2,settings
+chronological,Linear regression,train,89.6653,66.2197,0.689,one-hot
+chronological,Linear regression,validation,145.7921,111.2149,0.6018,one-hot
+chronological,Regression tree,train,13.4591,4.9517,0.993,{'max_depth': 17}
+chronological,Regression tree,validation,79.5595,49.0916,0.8814,{'max_depth': 17}
+chronological,Gradient boosting (bonus),train,30.8532,20.1152,0.9632,"{'learning_rate': 0.1, 'max_leaf_nodes': 15}"
+chronological,Gradient boosting (bonus),validation,60.5407,41.1605,0.9313,"{'learning_rate': 0.1, 'max_leaf_nodes': 15}"
+chronological,Linear regression,test,121.3984,89.1713,0.6373,one-hot
+chronological,Regression tree,test,89.81,58.1661,0.8015,{'max_depth': 17}
+chronological,Gradient boosting (bonus),test,68.3585,44.8021,0.885,"{'learning_rate': 0.1, 'max_leaf_nodes': 15}"
+random,Linear regression,train,101.5212,75.2645,0.6868,one-hot
+random,Linear regression,validation,104.0509,76.9596,0.6902,one-hot
+random,Regression tree,train,26.5551,19.0598,0.9786,{'max_leaf_nodes': 1024}
+random,Regression tree,validation,52.1138,32.1834,0.9223,{'max_leaf_nodes': 1024}
+random,Gradient boosting (bonus),train,22.5679,14.5256,0.9845,"{'learning_rate': 0.1, 'max_leaf_nodes': 63}"
+random,Gradient boosting (bonus),validation,36.6097,22.8535,0.9616,"{'learning_rate': 0.1, 'max_leaf_nodes': 63}"
+random,Linear regression,test,99.7374,74.2987,0.6752,one-hot
+random,Regression tree,test,55.5128,31.6296,0.8994,{'max_leaf_nodes': 1024}
+random,Gradient boosting (bonus),test,37.0324,22.3049,0.9552,"{'learning_rate': 0.1, 'max_leaf_nodes': 63}"

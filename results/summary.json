@@ -1,0 +1,34 @@
+{
+  "n_rows": 17379,
+  "n_features": 12,
+  "rows": {
+    "train": 13003,
+    "validation": 2208,
+    "test": 2168
+  },
+  "chronological": {
+    "tree_params": {
+      "max_depth": 17
+    },
+    "gb_params": {
+      "learning_rate": 0.1,
+      "max_leaf_nodes": 15
+    },
+    "best_depth": 17,
+    "best_leaves": 512,
+    "best_cv_depth": 10
+  },
+  "random": {
+    "tree_params": {
+      "max_leaf_nodes": 1024
+    },
+    "gb_params": {
+      "learning_rate": 0.1,
+      "max_leaf_nodes": 63
+    }
+  },
+  "tree_n_leaves_final": 9700,
+  "mean_cnt_2011": 143.79444765760556,
+  "mean_cnt_2012": 234.6663613464621,
+  "mean_cnt_test": 219.19649446494466
+}
