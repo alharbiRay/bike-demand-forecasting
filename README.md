@@ -5,6 +5,8 @@ Predicting how many bikes are rented **each hour**, and showing why the way you 
 > CSCE 484 – Introduction to Machine Learning · Project 7 · University of Ha'il · Dr. Rejab Hajlaoui
 > Team: Rayan Alharbi (202209462) and [COLLEAGUE NAME] ([ID])
 
+**Deliverables:** [Report (PDF)](report/report.pdf) · [Slides (PDF)](presentation/presentation.pdf) · [Notebook](notebooks/bike_demand.ipynb) · [Speaker guide (Arabic)](presentation/speaker_guide.md)
+
 ![Training vs validation error as the tree grows](figures/light/tree_depth_curve.png)
 
 ## Key finding
@@ -69,8 +71,9 @@ bike-demand-forecasting/
 │   └── plots.py       # every figure, in a light (report) and dark (slides) theme
 ├── figures/light/ , figures/dark/   # PNG, 200 dpi
 ├── results/           # metrics.csv, sweeps, feature importance, summary.json
-├── report/            # report.docx + build_report.py
-└── presentation/      # presentation.pptx + build_presentation.py
+├── report/            # report.docx, report.pdf, build_report.py, export_pdf.ps1
+└── presentation/      # presentation.pptx, presentation.pdf, build_presentation.py,
+                       # finalize.ps1, speaker_guide.md
 ```
 
 ## How to run
@@ -84,7 +87,13 @@ uv run python report/build_report.py                                            
 uv run python presentation/build_presentation.py                                         # presentation/presentation.pptx
 ```
 
-Optional (Windows + PowerPoint): `powershell -ExecutionPolicy Bypass -File presentation\finalize.ps1` embeds the Lato font into the deck and exports slide previews.
+Optional (Windows + Microsoft Office), to make the PDF copies:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File report\export_pdf.ps1        # report/report.pdf
+powershell -ExecutionPolicy Bypass -File presentation\finalize.ps1    # embeds Lato in the deck, presentation/presentation.pdf
+```
+
 To open the notebook interactively: `uv run jupyter lab`.
 
 All random seeds are fixed (`random_state=42`), so every run gives the same numbers.
