@@ -180,7 +180,7 @@ para(
     color=MUTED,
     after=0,
 )
-para("Team: Rayan Alharbi (202209462) and [COLLEAGUE NAME] ([ID])", size=9.5, color=MUTED, after=10)
+para("Author: Rayan Alharbi (202209462)", size=9.5, color=MUTED, after=10)
 
 # ------------------------------------------------------------------ 1. Problem
 heading("1. Problem definition")

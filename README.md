@@ -3,7 +3,7 @@
 Predicting how many bikes are rented **each hour**, and showing why the way you test a forecasting model matters as much as the model itself.
 
 > CSCE 484 – Introduction to Machine Learning · Project 7 · University of Ha'il · Dr. Rejab Hajlaoui
-> Team: Rayan Alharbi (202209462) and [COLLEAGUE NAME] ([ID])
+> Author: Rayan Alharbi (202209462)
 
 **Deliverables:** [Report (PDF)](report/report.pdf) · [Slides (PDF)](presentation/presentation.pdf) · [Notebook](notebooks/bike_demand.ipynb) · [Speaker guide (Arabic)](presentation/speaker_guide.md)
 
