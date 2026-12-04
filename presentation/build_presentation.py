@@ -199,7 +199,7 @@ s = new_slide(number=False)
 stripes(s)
 text(s, LEFT, Inches(2.2), Inches(9), Inches(1.2), "Bike Rental Demand Prediction", 46, TEXT, TITLE_FONT)
 text(s, LEFT, Inches(3.35), Inches(9), Inches(0.5), "Predicting hourly demand, and testing it honestly", 22, SKY)
-text(s, LEFT, Inches(4.6), Inches(9), Inches(0.4), "Rayan Alharbi (202209462)  ·  [COLLEAGUE NAME] ([ID])", 18, TEXT)
+text(s, LEFT, Inches(4.6), Inches(9), Inches(0.4), "Rayan Alharbi (202209462)  ·  Abdulrahman Alanazi (202209256)", 18, TEXT)
 text(
     s,
     LEFT,
@@ -214,7 +214,7 @@ text(s, LEFT, Inches(5.5), Inches(10), Inches(0.4), "University of Ha'il  ·  Pr
 notes(
     s,
     [
-        "السلام عليكم، نحن ريان و[اسم الزميل].",
+        "السلام عليكم، نحن ريان وعبدالرحمن.",
         "مشروعنا هو التنبؤ بعدد الدراجات المؤجرة في كل ساعة.",
         "وسنوضح أيضاً لماذا طريقة اختبار النموذج مهمة جداً.",
     ],
@@ -627,7 +627,7 @@ s = new_slide(number=False)
 stripes(s)
 text(s, LEFT, Inches(2.7), Inches(9), Inches(1.2), "Thank you", 54, TEXT, TITLE_FONT)
 text(s, LEFT, Inches(3.9), Inches(9), Inches(0.5), "Questions?", 26, SKY)
-text(s, LEFT, Inches(5.1), Inches(9), Inches(0.4), "Rayan Alharbi  ·  [COLLEAGUE NAME]", 16, MUTED)
+text(s, LEFT, Inches(5.1), Inches(9), Inches(0.4), "Rayan Alharbi  ·  Abdulrahman Alanazi", 16, MUTED)
 notes(s, ["شكراً لكم على الاستماع.", "يسعدنا الإجابة على أسئلتكم."])
 
 OUT.parent.mkdir(exist_ok=True)
